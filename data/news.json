@@ -1,30 +1,59 @@
 {
- "lastFetched": "2026-11-28T03:23:51.881Z",
+ "lastFetched": "2026-11-29T02:23:15.146Z",
  "addedLastRun": [
-  "0a356f9c4ac4",
-  "23902067fdcc",
-  "5776fab44e9b",
-  "c42a69cd6a70",
-  "12c0b1c8e0b5",
-  "e0d658dcaa19",
-  "c1fcb3f1ea18",
-  "c819974d4aa0",
-  "6e51c44b466a",
-  "56cfa16da5a1",
-  "3b3454ed3ff0",
-  "dc018138b06a",
-  "ccf8c7f273ef",
-  "5e41d5f27431",
-  "804a14cabe6b",
-  "c56982be40ae",
-  "b73c0cf1352f",
-  "8e498714b0b7",
-  "b55591480324",
-  "240aae07fbdc",
-  "8051b62359e9",
-  "46f3a43ee860"
+  "b4db98c34a51",
+  "67834a5c4dbf",
+  "6b64d22a193c",
+  "a9240852aae1",
+  "b0f2dc5d8588",
+  "ae307566d536",
+  "de51bff505ab",
+  "c9342fb59cea",
+  "c55f4c8ebce8"
  ],
  "news": [
+  {
+   "id": "ae307566d536",
+   "title": "TEL加碼南台灣S廊帶！台南研發中心今年啟用 2027再設高雄新辦公室",
+   "source": "知新聞",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfaTFUYW1KeDdHaGdPaml1X2p5ZjYyT1YyQzJaWmxwYU1kNnd6UkRrb3ZVWU1WNU0xZGF1bm5LZ2VfWndCY2hMSlZ1SEprN09hREN2OWNtbXQ3aml6QVZDclBhLWpOZ29yUndvZFZJOA?oc=5",
+   "category": "新開店",
+   "date": "2026-11-29T01:37:00.000Z",
+   "snippet": "",
+   "district": "新市區",
+   "lat": 23.0815,
+   "lng": 120.2764,
+   "firstSeen": "2026-11-29T02:23:15.146Z",
+   "story": "2ee7d26d55dc"
+  },
+  {
+   "id": "c9342fb59cea",
+   "title": "2026台南市長激戰落幕！陳亭妃勝出承諾全力推動市政建設",
+   "source": "PChome Online 新聞",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcE03U24xbnNnQl9UR244bWJnTnU2aEFjYk5aRngya2x0dnNUZlF1Y09ITjJqa2RCZHNwMlVRRDNpbEdNYkxucFgtMTBQZXF4WlNJWk54MkNZcks4SkhtYThPeVNqU1N5a3FldTBIZTktOTF4QkZ5N1JqZklRMVZyejVxNjBlaFJucXQ2UQ?oc=5",
+   "category": "",
+   "date": "2026-11-28T11:58:45.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-11-29T02:23:15.146Z",
+   "story": "c9342fb59cea"
+  },
+  {
+   "id": "de51bff505ab",
+   "title": "台南公辦都更完成8案招商 無償取得1,293戶社宅省200億",
+   "source": "蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43Y1hYa0x5TF9CcHpGQmdIa0xBNmFxM0NJQnpUeTd6RlBNZEZvcXpQMHh0Z045NzlEQmdLXy1sb0k3WU9JQ0Qzc0djcXFXZ09UYnc?oc=5",
+   "category": "新建設",
+   "date": "2026-11-28T07:48:31.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-11-29T02:23:15.146Z",
+   "story": "d2d23e6ecf16"
+  },
   {
    "id": "c42a69cd6a70",
    "title": "「精巧版」IKEA台南店12月1日開幕！ 獨家展間、台南限定美食等你嘗鮮",
@@ -51,7 +80,7 @@
    "lat": 23.0098,
    "lng": 120.2128,
    "firstSeen": "2026-11-28T03:23:51.881Z",
-   "story": "46f3a43ee860"
+   "story": "c819974d4aa0"
   },
   {
    "id": "c1fcb3f1ea18",
@@ -110,6 +139,20 @@
    "story": "e9d23b062a4c"
   },
   {
+   "id": "6b64d22a193c",
+   "title": "IKEA來台南了！敲碗成功12／1南紡正式開幕 府城「限定菜單」曝光",
+   "source": "三立新聞",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5PYXFXbm14dWMzc1M2OVZYWlhKa3JUTHJvQmZCZEloQlhKM3pZdHhzdXFtSmZrcU00TUhZSmxDZnp4UTFBNFR1etIBTEFVX3lxTE1hWnA4X1VJUHhwNGE1Ry1faWVqNVMxRHJsQWtXWkI0Q1FOeHdJRmZ0Z2ExRHUtMHZDOWxxUnVJcndEZ2lBb3Npd3pqelI?oc=5",
+   "category": "新開店",
+   "date": "2026-11-27T07:04:00.000Z",
+   "snippet": "",
+   "district": "東區",
+   "lat": 22.9897,
+   "lng": 120.1969,
+   "firstSeen": "2026-11-29T02:23:15.146Z",
+   "story": "6b64d22a193c"
+  },
+  {
    "id": "56cfa16da5a1",
    "title": "台南社宅日照中心「宜居小東」預定116年啟用 (圖)",
    "source": "Yahoo新聞",
@@ -121,7 +164,7 @@
    "lat": 23.0116,
    "lng": 120.2008,
    "firstSeen": "2026-11-28T03:23:51.881Z",
-   "story": "46f3a43ee860"
+   "story": "c819974d4aa0"
   },
   {
    "id": "6e51c44b466a",
@@ -149,7 +192,7 @@
    "lat": 23.0198,
    "lng": 120.205,
    "firstSeen": "2026-11-28T03:23:51.881Z",
-   "story": "46f3a43ee860"
+   "story": "c819974d4aa0"
   },
   {
    "id": "dc018138b06a",
@@ -222,6 +265,20 @@
    "story": "d2d23e6ecf16"
   },
   {
+   "id": "67834a5c4dbf",
+   "title": "富士達保經嘉南三區部 台南永康新址開幕",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zaVpVSzBmcU0weFpQaEVWUGpCeEhEb2EyMkJxOGZ2eHN4WWlxV05KRWVfb2VENmhyajVaaW9JYjhKb2hfS0dxSlJBZm5Vc3g3R0dsUXZURkplZw?oc=5",
+   "category": "新開店",
+   "date": "2026-11-27T02:01:18.000Z",
+   "snippet": "",
+   "district": "永康區",
+   "lat": 23.0167,
+   "lng": 120.264,
+   "firstSeen": "2026-11-29T02:23:15.146Z",
+   "story": "67834a5c4dbf"
+  },
+  {
    "id": "3a225bb37e70",
    "title": "台南人等到了！開箱400坪首間IKEA 限定商品搶先曝光",
    "source": "好房網News",
@@ -289,7 +346,7 @@
    "lat": 23.3101,
    "lng": 120.2986,
    "firstSeen": "2026-11-27T03:41:35.399Z",
-   "story": "72fd1b95a82f"
+   "story": "129bc8dca950"
   },
   {
    "id": "a11f137616fb",
@@ -474,6 +531,20 @@
    "story": "d0c69776cdfa"
   },
   {
+   "id": "b4db98c34a51",
+   "title": "IKEA台南店開幕攻略！12/1插旗南紡購物中心，4大亮點、限定美食、滿額禮、營業時間一次看",
+   "source": "Marie Claire 美麗佳人",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45SW5qcnBuc1VsODBqYkJJVWpQbHBXRE9NOWdvMzNxbUU5Z25adHk0LTFZRjA2WUpHc2hlU3QwV2xOVFp1NEM5VGxwQ1h3Ymw1bkdCYjhBRGx2Q1ZCNGFGUlphMA?oc=5",
+   "category": "新開店",
+   "date": "2026-11-26T07:58:56.000Z",
+   "snippet": "",
+   "district": "東區",
+   "lat": 22.9883,
+   "lng": 120.1997,
+   "firstSeen": "2026-11-29T02:23:15.146Z",
+   "story": "b4db98c34a51"
+  },
+  {
    "id": "c2dff177bcad",
    "title": "IKEA台南開小店 首度進駐購物商場 規模400坪",
    "source": "工商時報",
@@ -514,6 +585,20 @@
    "lng": 120.2053,
    "firstSeen": "2026-11-27T03:41:35.399Z",
    "story": "e9d23b062a4c"
+  },
+  {
+   "id": "a9240852aae1",
+   "title": "台南永康「東橋安居」社宅釋出218戶！11月30日起受理招租申請 鄰近市圖新總館與雙公園",
+   "source": "樂上新聞網",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xUjhkLWdsSzF4aGlJckZlV25ialFGRDQ4eTFuSmNjSElXcmg0dm5MMWJ3NmNxVXlmOU11emxHRzY5SWhQM0xSUGg1Yjg?oc=5",
+   "category": "",
+   "date": "2026-11-26T06:54:10.000Z",
+   "snippet": "",
+   "district": "永康區",
+   "lat": 23.0343,
+   "lng": 120.2522,
+   "firstSeen": "2026-11-29T02:23:15.146Z",
+   "story": "a9240852aae1"
   },
   {
    "id": "547af9a25a7d",
@@ -710,6 +795,20 @@
    "lng": 120.1979,
    "firstSeen": "2026-11-27T03:41:35.399Z",
    "story": "e9d23b062a4c"
+  },
+  {
+   "id": "b0f2dc5d8588",
+   "title": "台南新營全民運動館竣工 明年上半年試運轉",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sQjVrbXlhWTVsNXBLQlJCalJKNEFoZjB3N2VvcWtjUFFfR1YxVDVpSFI0MkhGNVNJa1F4V1lEUm9pTTZPbkw1Wnk0VDVhRmxVc1B0THB2LWozNWo2RlY4QVltcVfSAWpBVV95cUxPQXZmeVhxM2d4RVhybTg2QVhfOGNVX2tHc2ZoSnJGWGx3NWRGaFd4UTgtSWF1SU94c0J5RE82NnFjbkVKTnFWUThJVW1yczVDdWVjYlNBbUZUaDVkYk9nNzBOd2xGeUFvRDdR?oc=5",
+   "category": "新落成",
+   "date": "2026-11-26T05:05:54.000Z",
+   "snippet": "",
+   "district": "新營區",
+   "lat": 23.3173,
+   "lng": 120.3064,
+   "firstSeen": "2026-11-29T02:23:15.146Z",
+   "story": "129bc8dca950"
   },
   {
    "id": "34fcb334fcff",
@@ -1354,6 +1453,20 @@
    "lng": "",
    "firstSeen": "2026-11-25T04:23:54.882Z",
    "story": "b6e849a14c99"
+  },
+  {
+   "id": "c55f4c8ebce8",
+   "title": "台南無人機輔助地政業務有成 黃偉哲：每年可省約1萬小時作業時間",
+   "source": "臺南市政府全球資訊網",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aME9WUmJpUkxzRmpMYjhNT0dXeDh0dzVqMjVxMFJMalRURWZvQVRCRmdpLVdRNW9vXzBGVEJzTmtoUEh0Zy1ZTDZrTWY0THBuNkhENEJsODZBbFdnYk5YT1p5TDY0a0NTWWQ3VUZDT1hmT04zZVctRmF3?oc=5",
+   "category": "",
+   "date": "2026-11-23T18:04:36.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-11-29T02:23:15.146Z",
+   "story": "c55f4c8ebce8"
   },
   {
    "id": "240aae07fbdc",
@@ -15955,7 +16068,7 @@
    "lat": "",
    "lng": "",
    "firstSeen": "2026-09-16T23:42:14.292Z",
-   "story": "375639d77b87"
+   "story": "549e6369ba63"
   },
   {
    "id": "cf5fdcb41003",
@@ -16501,7 +16614,7 @@
    "lat": 23.2257,
    "lng": 120.2364,
    "firstSeen": "2026-09-14T23:55:07.457Z",
-   "story": "be04422a5d7d"
+   "story": "bca4cb3d6333"
   },
   {
    "id": "bb1fdc637477",
@@ -16515,7 +16628,7 @@
    "lat": "",
    "lng": "",
    "firstSeen": "2026-09-17T23:35:34.138Z",
-   "story": "c237dddc0ecd"
+   "story": "835a81fd538e"
   },
   {
    "id": "655e91928e5d",
@@ -16557,7 +16670,7 @@
    "lat": "",
    "lng": "",
    "firstSeen": "2026-09-17T23:35:34.138Z",
-   "story": "c237dddc0ecd"
+   "story": "835a81fd538e"
   },
   {
    "id": "ba3c8d9e9aa1",
@@ -16698,132 +16811,6 @@
    "lng": "",
    "firstSeen": "2026-09-23T23:49:07.396Z",
    "story": "8edd3a3003f4"
-  },
-  {
-   "id": "c237dddc0ecd",
-   "title": "台南創全國之先推AI教育基礎建設 黃偉哲：讓AI助攻學習",
-   "source": "nownews.com",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xYmZCOXhwVmxKNGNyRE80R3FCbUVrR2hHMGI2dG5SM2hXeFNFZ2VtcUZNVlk1M0NHbmI1WFpvajBZYXM0OWFSRVJEZnjSAVJBVV95cUxQUGR1RmFUZFJSVVFsQmRycVlORC1MeWlRZEJkZUtZTjdWbEVfVThvNWxQbTRYLWUxcE5ZNHhsWEMxYU9jRFpSUHJEbFFjY0hGajVB?oc=5",
-   "category": "",
-   "date": "2026-09-14T07:00:00.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-09-25T23:59:19.826Z",
-   "story": "c237dddc0ecd"
-  },
-  {
-   "id": "23be893e6834",
-   "title": "台南充電樁有192席待驗收送電 台電：全力配合市府規劃時程",
-   "source": "news.pts.org.tw",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oUFUwSGJTc2s2ZnQya0N5c3BDX1JXR01oUlI5MjV4azlwODB3YkMtZUprSHJjZHpSTE1CanJWSnNYaml6OE9BRXM2RkQzXzQ?oc=5",
-   "category": "",
-   "date": "2026-09-14T07:00:00.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-09-26T23:42:51.635Z",
-   "story": "23be893e6834"
-  },
-  {
-   "id": "da374f0e6118",
-   "title": "台南砸22億推AI教育 全市全面啟動智慧教學",
-   "source": "自由時報",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUSDJJbExqTHlXWEJCR2RodVVBaHlBU2hkamp3cUdIX2RzRlZWQ1NsMFhOM09KV0Z2Mnhab01KNkFZOHktQUlHRFZxanhyRHNZVElOUk5IM3JVY1JFOXhOMWdEX0PSAWpBVV95cUxPdm9qOVpzUllfRVVZaW04dk9ES2pSaENXeEQyb3htaExmQjk2NkY2ZGpOWm1GSzk4dGlPZmV1REl4bzdzZE1XV0RZSU5RWDlsbGhQdDd2SWNqMXQ5OUIxcEhvcnZxd2hGSGhR?oc=5",
-   "category": "",
-   "date": "2026-09-14T06:44:05.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-09-14T23:55:07.457Z",
-   "story": "da374f0e6118"
-  },
-  {
-   "id": "be04422a5d7d",
-   "title": "台南下營抽水站挖到右武衛遺址「卡關」 議員批：防洪工程一拖再拖",
-   "source": "udn.com",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOb2xEN2dtRzBiUzlwZ2JfZkpnVlpFZE9iZXpnY2g4aW9TeXpFQ1J3bEVOVjNmVzZBd2F3dEliU0lJaDJqSjF2NEFfVHlRNEpt0gFWQVVfeXFMTTRPNW14ME9pRlBXWU5BNHVla1VSTmJHZG9vblBMZkphLW5iNm1JTVBDN01SVVNXVmRSX1hEd1VMUVVHTXprMXVKcllVek5fNHhjRlR3S2c?oc=5",
-   "category": "新建設",
-   "date": "2026-09-14T05:40:44.000Z",
-   "snippet": "",
-   "district": "下營區",
-   "lat": 23.2343,
-   "lng": 120.2696,
-   "firstSeen": "2026-09-15T23:34:14.406Z",
-   "story": "be04422a5d7d"
-  },
-  {
-   "id": "d83f8677ac1a",
-   "title": "三井不動產深耕台灣10年重兵佈局中南部！LaLaport高雄2027年開、台南高雄住宅案齊發",
-   "source": "富比士地產王",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVJpWDlCenMtQktfVjN2LXFpMTlYNFh6MGdXMnpIRWdYdXBDMUhqMC1jV1kxT0Q4bXR1aVRvdnlhNTZKaV9TdXo1b3FadUhpSzZhOEZPSlFvMk5JTkFmZVVpeFVKVnZ6UmZBczkzWmVsY0VvZFdWVlJKY01XM0VwOGVKajA2bE9nbGlQb2Y0MU04aVZyYXdoMjdn?oc=5",
-   "category": "",
-   "date": "2026-09-14T05:22:25.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-09-15T23:34:14.406Z",
-   "story": "d83f8677ac1a"
-  },
-  {
-   "id": "eccf323adf30",
-   "title": "萌翻！「三麗鷗甜心復古快閃店」登陸台南新光三越小北門",
-   "source": "NOWnews今日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0bGpVVG9ubEJJWUlrQVdSRUhoNnIxbU9pbUhhRHNvNFZ3X25JdVJKLUNzTTNyLUpqY2JVWUxhQTdjM1Axb0hJTlpOSDlMb1BkUGfSAVJBVV95cUxQdGxqVVRvbmxCSVlJa0FXUkVIaDZyMW1PaW1IYURzbzRWd19uSXVSSi1Dc00zci1KamNiVVlMYUE3YzNQMW9ISU5aTkg5TG9QZFBn?oc=5",
-   "category": "新開店",
-   "date": "2026-09-14T05:21:26.000Z",
-   "snippet": "",
-   "district": "中西區",
-   "lat": 22.9949,
-   "lng": 120.1712,
-   "firstSeen": "2026-09-14T23:55:07.457Z",
-   "story": "eccf323adf30"
-  },
-  {
-   "id": "82428c4e1bbb",
-   "title": "台南首推AI教育基礎建設 全面落實「生生有平板」",
-   "source": "台灣好新聞",
-   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNMFZfRmo2TzZwdVhZLXVNcDUwT0dUanFHUy1hN3VQTmppa2hNV3lrc19LYXE4MFFldldzZHdmbWxudVdzaXZzZTBtd1B4cTlFZ3lBWElJekphRHdUd1BHN2QwLU5JYmgtMWZKSUx4SWxxbjRYeHh1TVBDdUhmU01taDI0WC1xekFieGQ0VVMyeXR5djI1dW5KU1ZWQ21YbGVDTURPV0xVQVVDbGpUT1h5YmpyNzBnUWdqMkZFZk51aEZ4aGRrWTJKM2lwTnFWSTF5S1gzdnRKeFJrVmJBazZQQmRLWXVtNU5jZ2FOS3BHbmdBLThhUi1iTVZCcmN3eDAzdkFOQWJBc2hiM1NTaHlWbDdGTzVOdGYtNUFuT1FBUEMtblQ4TXRnWDd2cGM1alRYZ0tZQUJtS1BQR2ttTFlZaVYyMnRPT2U4TnNYMDBhclc?oc=5",
-   "category": "",
-   "date": "2026-09-14T04:29:27.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-09-14T23:55:07.457Z",
-   "story": "1d9075042124"
-  },
-  {
-   "id": "375639d77b87",
-   "title": "土方去化問題難解 台南平實轉運站工程停擺",
-   "source": "公視新聞網PNN",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hTmI5cHJaaEJ5SE5LOHFQY0xOcUU3T2N3MnNaTURONWUyNG84Sjgtc2hVQ2I5T25hSF9ncGlFTTdVZm04R0R0OW5aSnRJOVU?oc=5",
-   "category": "新建設",
-   "date": "2026-09-14T04:01:11.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-09-16T23:42:14.292Z",
-   "story": "375639d77b87"
-  },
-  {
-   "id": "1d9075042124",
-   "title": "台南砸22億元打造AI教育基礎建設 「生生有平板」全面啟動適性學習",
-   "source": "yesmedia.com.tw",
-   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQeVZzTmN3TFJoUkRDeHpkT3FlSUd1RTVGRDM0YjdPdXhVdTVuZTdOTUdxWEhtdlJWbDk2cWJReGJXNF9MOTRsU0F1Szg5VWVBX2lZYmpGZC1sRFVacEVjX01ka0lGSFVPLWRUQWRSMFhXZEIxc2NEWWZ0U25fVzZqUWZ0ZEk3bWw2Wk0xU21QVFR6ZWdKU0RRRUhiUWtGeG5WWmNjUTZtLWQyaWZOUW4yaGZmVFFpT1ZFTjhVMHR0N2dlc3l6OWU0dlh1cGtwOWxOenJpTkJ0bE43cU12WWtfQzM3SldNM25ZbWFPdkx1WmVRUzBRSXl0cURXY1VkQ3JnbTIxX24xaTFSZGk2bGFLYUdjeXdKWlloQ0diQkdiV2d6Y01Ga1ZkN1RaMVBzWWpFaE9lcG1IZi1GZmxQUVhOeGg4VWU?oc=5",
-   "category": "",
-   "date": "2026-09-14T02:58:18.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-09-14T23:55:07.457Z",
-   "story": "1d9075042124"
   }
  ]
 }
