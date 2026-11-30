@@ -1,15 +1,12 @@
 {
- "lastFetched": "2026-11-29T02:23:15.146Z",
+ "lastFetched": "2026-11-30T02:48:56.462Z",
  "addedLastRun": [
-  "b4db98c34a51",
-  "67834a5c4dbf",
-  "6b64d22a193c",
-  "a9240852aae1",
-  "b0f2dc5d8588",
-  "ae307566d536",
-  "de51bff505ab",
-  "c9342fb59cea",
-  "c55f4c8ebce8"
+  "2661dbdeac13",
+  "40542e6dd875",
+  "362b39326a30",
+  "bb4eb9912ebb",
+  "841f527617b7",
+  "b5e5bc0f9e0b"
  ],
  "news": [
   {
@@ -545,6 +542,20 @@
    "story": "b4db98c34a51"
   },
   {
+   "id": "841f527617b7",
+   "title": "「116年度商圈環境與友善服務設施改善計畫」，請符合資格之商圈組織踴躍提出申請。",
+   "source": "臺南市政府全球資訊網",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX29qeUJOUmRBSEJfNDFoUE1aeklINENDWHRlVzR6WjhVWnhtcmpFWnZUZ1g1NFJTM1RPYm9zcUNNS2FTQTFiMGZUZ0dSNVVKT2Y4alpab0JUM2owX3ZSS0N4bjJDRE95dmJoY1h2dm9TczhmOHBsQlBCRXcxREFyMGNn?oc=5",
+   "category": "",
+   "date": "2026-11-26T07:54:11.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-11-30T02:48:56.462Z",
+   "story": "841f527617b7"
+  },
+  {
    "id": "c2dff177bcad",
    "title": "IKEA台南開小店 首度進駐購物商場 規模400坪",
    "source": "工商時報",
@@ -1007,6 +1018,20 @@
    "story": "804a14cabe6b"
   },
   {
+   "id": "b5e5bc0f9e0b",
+   "title": "台南工務局以AI智慧科技打造「南121線」職安標竿 勇奪金安獎「特優」",
+   "source": "台灣民眾電子報",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9acmNRR3pBOXMxMXQwSElZRXh3MGttQmtFRTJpZjNKc1VIT1RuRHZ1aHl3QzA3U1dDalhLTnM4WS1SZjJ0bDNTMg?oc=5",
+   "category": "",
+   "date": "2026-11-25T12:36:05.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-11-30T02:48:56.462Z",
+   "story": "b5e5bc0f9e0b"
+  },
+  {
    "id": "9b6b0415680b",
    "title": "台南南區大改造！市府斥資1.6億改建老市場 660戶社宅同步布局",
    "source": "好房網News",
@@ -1145,6 +1170,20 @@
    "lng": "",
    "firstSeen": "2026-11-25T04:23:54.882Z",
    "story": "06dc2e510650"
+  },
+  {
+   "id": "40542e6dd875",
+   "title": "科學的盡頭是玄學！黃仁勳復職台股創史上最大漲點網朝聖台南武廟月老點燈文：比國安基金還猛",
+   "source": "Yahoo股市",
+   "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxNemluUHJPaTRKazNZclc1N3FTVFYyMTF2ZkNzTmFCUFhibHZnSDJqMm9HMXNybWg5bkxMR0lNdG5mT3BFYU5YVl9xcW5vNHV4R3NXQ3otMWYtU1E5Y2d3bjhNN2ItTTkwNVJXOVp6Q0R5MHVHcU5ZZkN5ZWZxUHJVTUtsVlQtZnIyOWRkSWdVOVNTOVd5ekd4bGFESnNnM0JkdEJjRko4RlZaYTlGd3hFTGJHS0RuNnZraXZQMzNkWFp1dGY1MHdOV3JEa3ZzNTlvaDZHM3U0SU92NHVaaE5qeDVxV0xPbVk2N1p0Z2IxRGViLXQ3Rzhkc2IzenZFZ1BkTlhvSTNSZUlkckhBX21IMWNnZm1PMlNmZzc1SU9majN6MHB1U1hYbU5RMjFLbldfWElnSjVaUzE1SHNlbjhHY21ZR3RFNEV5RkJucncxTDBrbmtGSVEwaDNPNEdCczBjQkNReFM3Tjh3eHJ5c0N2bWdPMjRNRFNiSUNKTXY5QjE3UnpvWTcxd1hpUWdyWFpmeU5TeGVoNGlBNlV3dEF1b2JQSjhaRlM3eHpnM2NGNEtaUVROSHJBNnd3LWxwR3kzX2lRTWtSUEY5SkVMc2V6WUc2Rm5QSzFVNUtZTU5CSnB3RGZ5eFMwRm1sT1ZNSW5XNUJpUEZXcXVoNFVKWjVHcHhNRVRsTF8tTll0Sy1na2lkQmYzM0NJWDFIOWdHOGFNdDRXcC1hR0M0YjRndHlleTRiUmowYnJLVHNlcFZLN2pESEc3U1dVb1Blbw?oc=5",
+   "category": "",
+   "date": "2026-11-24T22:15:00.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-11-30T02:48:56.462Z",
+   "story": "40542e6dd875"
   },
   {
    "id": "bb8f5f41d73e",
@@ -1607,6 +1646,20 @@
    "lng": "",
    "firstSeen": "2026-11-25T04:23:54.882Z",
    "story": "d8b3b4f94011"
+  },
+  {
+   "id": "bb4eb9912ebb",
+   "title": "台南水利局發表「台南水利、精彩八年」治水專書 獲市長黃偉哲肯定",
+   "source": "中華新聞雲／中華日報",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xNU1iNzZiZGdvLW9ubnpNWFVra2NzT3VILTVCcm0zcEJwcFN0WnBZejV5SzAwUFdCLTVCWTA5STdpd2dUU0pYel9KU09SX2g3VGc?oc=5",
+   "category": "",
+   "date": "2026-11-23T04:53:33.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-11-30T02:48:56.462Z",
+   "story": "bb4eb9912ebb"
   },
   {
    "id": "3c7cb37f1937",
@@ -2673,6 +2726,20 @@
    "story": "c56982be40ae"
   },
   {
+   "id": "2661dbdeac13",
+   "title": "AI人才需求增 台南成立技職大聯盟 串聯AMD、學校打造人才庫",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ScTlvWWpNVWo1dVRpc0FaaC1zbXdYRE5hel80UmJBQ0xhdnNqbURObFVkTWw2NDJFanh0R3doejFtNGNqTlFiSVVhcllJd25KQW9wOTRGWFlyQdIBX0FVX3lxTE9nT2pESnFLcW52aHhLbGN3WnQxWVZVWTVXMzZSdE5YN000NHJhbHhiTWo1MC1OYlpmZy1mek5iYU9KVDdzYk5CUFhxbGxLSjNLOGpGZzMwS1ZQY294dzdR?oc=5",
+   "category": "",
+   "date": "2026-11-17T08:00:00.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-11-30T02:48:56.462Z",
+   "story": "2661dbdeac13"
+  },
+  {
    "id": "6a659aabceb4",
    "title": "台南永康大灣活動中心仍在籌建 臨時活動中心先啟用",
    "source": "自由時報",
@@ -2797,6 +2864,20 @@
    "lng": 120.4559,
    "firstSeen": "2026-11-17T04:02:59.045Z",
    "story": "5e0b3408fe79"
+  },
+  {
+   "id": "362b39326a30",
+   "title": "台南10月房市衰退幅度 冠6都",
+   "source": "中華新聞雲／中華日報",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FR2lNTmpxZFFRaEdUOVp5ZmZ2Qk9sVEpKcGRFdDJLcHdNaFItTm5idm05WjdHVVpuN3VRMlc3V2p2LXBWeWtuVWdDTVRPcjJRRFE?oc=5",
+   "category": "",
+   "date": "2026-11-16T10:52:44.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-11-30T02:48:56.462Z",
+   "story": "362b39326a30"
   },
   {
    "id": "e58b50bcf959",
@@ -16727,90 +16808,6 @@
    "lng": "",
    "firstSeen": "2026-09-17T23:35:34.138Z",
    "story": "acdebe9c9c26"
-  },
-  {
-   "id": "c93566546b42",
-   "title": "南科奇美醫院挖出史前遺物 初判為「大湖文化」停工搶救",
-   "source": "公視新聞網PNN",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zeFFtVzc1bS1UYXlKeFYtdlBzLWhPRzU3bktjZXpnS2Q3ODFxZ3d3S1V3alViWjVxY0RCcDUtU3JPLWFBalJONnhPcV82UlE?oc=5",
-   "category": "",
-   "date": "2026-09-14T07:00:00.000Z",
-   "snippet": "",
-   "district": "永康區",
-   "lat": 23.0331,
-   "lng": 120.2384,
-   "firstSeen": "2026-09-17T23:35:34.138Z",
-   "story": "c93566546b42"
-  },
-  {
-   "id": "46d766d1eddc",
-   "title": "台南原魚市場改建BOT案無進度 觀旅局：民間負責人驟逝影響",
-   "source": "公視新聞網PNN",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJdnRsMm9WM3ZBZlJNQnZHX0Z0ZmFNYlZqajNmUjVDekkxSVFZbG1RaEN2UVdnQktsNFl4THJZM0F4c3lZcGN0akpWZmJRVjQ?oc=5",
-   "category": "",
-   "date": "2026-09-14T07:00:00.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-09-19T23:17:00.520Z",
-   "story": "46d766d1eddc"
-  },
-  {
-   "id": "facdd16d6d2e",
-   "title": "台南抽水站工程挖出遺址暫停 水利局預計9月後恢復施工",
-   "source": "公視新聞網PNN",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Tc3habFJoWmFJeVNoSU5wcThaUHNnUkFCQktiM01keWR3ZHA3ZjlyM2RBMGVBUkx1Q0p0cUZXRnhybHp2WDFVTDNqNWxWTGc?oc=5",
-   "category": "新建設",
-   "date": "2026-09-14T07:00:00.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-09-20T23:20:51.499Z",
-   "story": "facdd16d6d2e"
-  },
-  {
-   "id": "646ccbf5461d",
-   "title": "台南二王公墓重劃區浪犬追車 黃偉哲：利用空地設臨時圍籬",
-   "source": "公視新聞網PNN",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlQVNldS1xQUZDXzl4YVpIYWRtakg1eDNUSUVtUXpsTmJIejkwMmdYaTBuYXI0d3Y4N2hWQ1A1ZzEwSDd6YlF3NDl6NlNZX1E?oc=5",
-   "category": "",
-   "date": "2026-09-14T07:00:00.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-09-20T23:20:51.499Z",
-   "story": "646ccbf5461d"
-  },
-  {
-   "id": "27961a2e25b1",
-   "title": "台南首府大學舊址鴿群進駐 市府盼「人鳥共存」先加強消毒",
-   "source": "公視新聞網PNN",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jMUh5NUF3VGJZeXBka0hwYkZrVHRLS0E1YmVBNWRQVmgwbkM2MFlGaFFfTWwxT2txR1hpX3poNkxfSHp6d1RXdjA1RzlvbGs?oc=5",
-   "category": "新開店",
-   "date": "2026-09-14T07:00:00.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-09-20T23:20:51.499Z",
-   "story": "27961a2e25b1"
-  },
-  {
-   "id": "8edd3a3003f4",
-   "title": "台南某醫院停車場入口過窄 身障者控無障礙設施規劃不周",
-   "source": "公視新聞網PNN",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JS25pWG1tMTEyS2YxVjBPZ3V3VHJTVWhBQkY2THhLbkp4ZG5xa1pUS3BZRF9aLU03NlZPb1VqTGhDVjNDQ2xHSDlkTzdDM28?oc=5",
-   "category": "",
-   "date": "2026-09-14T07:00:00.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-09-23T23:49:07.396Z",
-   "story": "8edd3a3003f4"
   }
  ]
 }
