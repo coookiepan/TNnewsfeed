@@ -1,9 +1,9 @@
 {
- "ranAt": "2026-12-07T02:44:04.730Z",
+ "ranAt": "2026-12-08T07:10:58.627Z",
  "sources": [
   {
    "name": "Google News",
-   "fetched": 175,
+   "fetched": 171,
    "errors": []
   },
   {
@@ -22,17 +22,17 @@
    "name": "政府電子採購網",
    "fetched": 0,
    "errors": [
+    "listbydate 20261208: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
     "listbydate 20261207: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "listbydate 20261206: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "listbydate 20261205: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    "listbydate 20261206: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
    ]
   }
  ],
- "totalNew": 11,
+ "totalNew": 20,
  "totalAfterMerge": 1200,
  "pruned": 0,
  "districtBackfilled": 0,
- "stories": 950,
- "duplicatesMerged": 250,
- "withoutDistrict": 612
+ "stories": 947,
+ "duplicatesMerged": 253,
+ "withoutDistrict": 608
 }
