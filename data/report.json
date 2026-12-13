@@ -1,12 +1,10 @@
 {
- "ranAt": "2026-12-12T11:17:30.673Z",
+ "ranAt": "2026-12-13T09:12:09.464Z",
  "sources": [
   {
    "name": "Google News",
-   "fetched": 137,
-   "errors": [
-    "query「台南 設廠 OR 投資 OR 擴廠」: HTTP 429"
-   ]
+   "fetched": 150,
+   "errors": []
   },
   {
    "name": "PTT",
@@ -24,17 +22,17 @@
    "name": "政府電子採購網",
    "fetched": 0,
    "errors": [
+    "listbydate 20261213: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
     "listbydate 20261212: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "listbydate 20261211: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
-    "listbydate 20261210: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+    "listbydate 20261211: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
    ]
   }
  ],
- "totalNew": 12,
+ "totalNew": 10,
  "totalAfterMerge": 1200,
  "pruned": 0,
  "districtBackfilled": 0,
- "stories": 952,
- "duplicatesMerged": 248,
- "withoutDistrict": 604
+ "stories": 953,
+ "duplicatesMerged": 247,
+ "withoutDistrict": 607
 }

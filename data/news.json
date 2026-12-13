@@ -1,20 +1,46 @@
 {
- "lastFetched": "2026-12-12T11:17:30.673Z",
+ "lastFetched": "2026-12-13T09:12:09.464Z",
  "addedLastRun": [
-  "3b840d9594f0",
-  "1dd5a12fccca",
-  "3be34d4a920e",
-  "b0af5fe0ae77",
-  "de00383193dd",
-  "8d8e4f8d14b1",
-  "57733903ff36",
-  "5d069155e2ae",
-  "c8757cfdf01c",
-  "5cfa081e4639",
-  "729f65692bb1",
-  "de7dea61572b"
+  "2cbc1bc3fe62",
+  "4a667f7437eb",
+  "d4b8cae73e78",
+  "ecf8d02200f1",
+  "5ec8da83d155",
+  "23145a512ed6",
+  "8e3b1bbda505",
+  "f5d083e69e16",
+  "4337bece5926",
+  "27f180215fb1"
  ],
  "news": [
+  {
+   "id": "f5d083e69e16",
+   "title": "畜牧廢水變綠能！台南八翁二期啟用 每日處理量破870公噸",
+   "source": "蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkd0R4Q0VEeXhkd0NwMUZnY0JJWEtKSFBUNDdzOHFBM3duM3FVWlJaRzhxY3A1QldiN20tM1hBN0szMXl4T19ZMEdfdEYtaVFyN3c?oc=5",
+   "category": "新開店",
+   "date": "2026-12-13T08:31:42.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-12-13T09:12:09.464Z",
+   "story": "f5d083e69e16"
+  },
+  {
+   "id": "8e3b1bbda505",
+   "title": "台南八翁畜牧糞尿處理中心二期啟用 急水溪污染可從嚴重減為中度",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxPZERSQ25pSkNmLWJ0UXA1YlNDbUsyQkkxREV3N1Joa3NLQktMTWhtTG5lYnpIak5MRFRZTTRkV1M3dVVsQzctUkhzOXpLVnFkVmxvQVoxVnBXNThSaTZIQU1KNHhPNHl2UG84T0hRQWdGWVRUenN0VHkxaFdCQWRLUnNqZ3JQMEFUdk55MzR3emZCR2RCVmlDTGZrUnROenJQMlgzZmpleWZQdG5Pb0s5dkNlUWpQX3NidnJ5b0NienUxTXpvYU5VVmR4TWhoR2RvajV5emp0UFM1T2ZOS3BheFF1WU04Z0ZKRnp3RmdtZ2lkWk9QSTJDVjBqOWNmUk9xTzJLY2pnWHFyLVdEd0hKc0pIRkcxMUJaWWN5amFnRl8tblA3TzVYZ0pleHlYMVE0aXBucnZRTWJQN053RExKRWdRR3RzcFhQRVRFTEJZemY0U0NRN2tWcUkzeGNDQ2FQRXVkRXFMTEhScEFuanNiZkpvNzE1NmtZZVAtNEV4dmFWTFJYaGgxQ0pDSTM5ckQwX190ajJsR0pHaERjOS1wdVBPeWNfTzB5T1hoT1BDb00?oc=5",
+   "category": "新開店",
+   "date": "2026-12-13T08:30:22.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-12-13T09:12:09.464Z",
+   "story": "8e3b1bbda505"
+  },
   {
    "id": "8d8e4f8d14b1",
    "title": "獲美協會84分高分認證！東山精品咖啡走出山區 進駐台南西市場",
@@ -28,6 +54,20 @@
    "lng": "",
    "firstSeen": "2026-12-12T11:17:30.673Z",
    "story": "8d8e4f8d14b1"
+  },
+  {
+   "id": "5ec8da83d155",
+   "title": "黃偉哲率台南產業赴日本山形 逾50場次商務媒合",
+   "source": "報新聞 Mega News",
+   "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPOWVOOUhWSm5XeS1yT2hSNWtibnNYUkdVS25xa0J5N1ZNYUtfVVpiQzUxcVRhSWVqQ1UtY0xzWFNIbjdfYTMwTGlhc2dTZzJsUWJfYjd2NzhObkFuX25WU0ZoVTAtTlg4c19ESEdWbmxoOGxHT0poRUtwcGJZSF91anp4NVp4eXV4enNhcFVxQ2hlR1pvRzFtd0RlQUpnbV8xRHNYaXVoVk5jS0FBVHdnUXN3NTUwSkNsbVNzQjBCNnRkeFYxLWVrU2pzQ3AzSjA3cG04bm5ERklFanVSUy1iTnh0LXFvbFQxaXphZnVJemFTN0VRQkRzLUZCYzJqSmFJRUNqSUFzeUtodHAwNFFwSUZJSEZFRXFLUTZ4NmhwUGhfaksyQjFyczNuWnBrOTUtMllPangzR2xIUmpmUm1NSThZS0p3ZERCdXJlS3pOSmNNNWljN1ByNzQxaHJtZw?oc=5",
+   "category": "",
+   "date": "2026-12-12T07:35:37.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-12-13T09:12:09.464Z",
+   "story": "5ec8da83d155"
   },
   {
    "id": "5cfa081e4639",
@@ -114,6 +154,20 @@
    "story": "57733903ff36"
   },
   {
+   "id": "ecf8d02200f1",
+   "title": "台南土地招商，喜樹灣裡、東區新都心釋出近7公頃開發契機",
+   "source": "3kingtw.com",
+   "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE05TDNTRFFqZU43Q0JuT1lSeFNJbEZzMUdaN2dIa2E3LUVIcVpJbm0yZlhwVW9FUWpzemNKZlNR?oc=5",
+   "category": "",
+   "date": "2026-12-11T10:19:41.000Z",
+   "snippet": "",
+   "district": "東區",
+   "lat": 22.9841,
+   "lng": 120.2219,
+   "firstSeen": "2026-12-13T09:12:09.464Z",
+   "story": "ecf8d02200f1"
+  },
+  {
    "id": "ec9601389f43",
    "title": "臺南雙案公辦都更聯合招商登場！南區喜樹灣裡、東區新都心釋出近7公頃開發契機預計取得約350戶公益住宅",
    "source": "樂上新聞網",
@@ -125,7 +179,21 @@
    "lat": 22.9805,
    "lng": 120.2217,
    "firstSeen": "2026-12-11T10:59:11.657Z",
-   "story": "ec9601389f43"
+   "story": "ecf8d02200f1"
+  },
+  {
+   "id": "27f180215fb1",
+   "title": "台南釋出2萬坪公有地都更！ 蓋住宅還將新增「3項民生設施」",
+   "source": "自由時報",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSMVRaZ0xjUXFoM0dfaFlnT3FjZngta2VQTDdibXhBTkFMeGdZamw0T1dQcjZIbklTUHFNcHM3TUs1YjIxdUk1c1Jqd0ZjeGhY?oc=5",
+   "category": "新建設",
+   "date": "2026-12-11T09:55:32.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-12-13T09:12:09.464Z",
+   "story": "27f180215fb1"
   },
   {
    "id": "02fd3ab97c5d",
@@ -156,6 +224,20 @@
    "story": "3ca108f71b43"
   },
   {
+   "id": "d4b8cae73e78",
+   "title": "賴清德台南參香籲團結 強調靠實力維護和平",
+   "source": "美麗島電子報",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UUHVmbTRqRHU0OEVjYUhFN2Z2eHJPRzItdE5QeTlWT1lkVXFhdGI1aGxiNGNKUWxDUGNod1JFV0xzanpic1hWMGh1LVFneDdNYkNmRl9kRjYzb3ZDek1RWnk2OTBzOVgzZkhjQ3NEX0M3c1lQYnVqRkNR?oc=5",
+   "category": "",
+   "date": "2026-12-11T09:13:48.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-12-13T09:12:09.464Z",
+   "story": "d4b8cae73e78"
+  },
+  {
    "id": "d479e57a6fe2",
    "title": "台南南區、東區公辦都更聯合招商 6.81公頃土地預計提供350戶公益住宅",
    "source": "蕃新聞",
@@ -168,6 +250,20 @@
    "lng": 120.2319,
    "firstSeen": "2026-12-11T10:59:11.657Z",
    "story": "d479e57a6fe2"
+  },
+  {
+   "id": "23145a512ed6",
+   "title": "台南沙崙啟動國家級算力中心，推動AI產業發展與科技轉型",
+   "source": "蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sLUR1WkVCTUotcGxDN3lGY01jZ0cxNkJ5TTNHZndscGRaTWhjaHp5VGd5bHNTc0hxelU2bkhvLTZUWkQtOUpTeDFNN0tPeUtZN0E?oc=5",
+   "category": "",
+   "date": "2026-12-11T08:17:45.000Z",
+   "snippet": "",
+   "district": "歸仁區",
+   "lat": 22.9606,
+   "lng": 120.2831,
+   "firstSeen": "2026-12-13T09:12:09.464Z",
+   "story": "23145a512ed6"
   },
   {
    "id": "5542d9b2214e",
@@ -912,6 +1008,20 @@
    "story": "c157235cc24c"
   },
   {
+   "id": "2cbc1bc3fe62",
+   "title": "萬客樓搬新家！免費紅茶豆漿、最新菜單、候位時間與試營運優惠",
+   "source": "輕旅行",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oRzNnUVZYVEljc1dhdnFNZ2ZLUTVJaENDSXJBRVRBOS1xMEt3S0JxbXBubjAtSThwb3lvVHJjTS1xQVk2Q2lVc0NmSDlFQQ?oc=5",
+   "category": "新開店",
+   "date": "2026-12-07T07:29:18.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-12-13T09:12:09.464Z",
+   "story": "2cbc1bc3fe62"
+  },
+  {
    "id": "2722a697013d",
    "title": "台南東寧地下道封閉15天！不是拆除 工務局：滲水嚴重整修",
    "source": "翻爆",
@@ -1638,6 +1748,20 @@
    "lng": 120.272,
    "firstSeen": "2026-12-06T02:30:17.361Z",
    "story": "5fa7940eb589"
+  },
+  {
+   "id": "4337bece5926",
+   "title": "台糖已終止台南中華東路大型物業租約 籲請民眾勿輕信招商詐騙資訊",
+   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRYk82a21GNm9DLUlkY1ZnS09TeTlGeUZnNkM3YjAzMF9kRmQxajRqY1pvU1FQVFg0dnMzeTJOMGFSalc1emRuYXZDSWlvWUtW0gFWQVVfeXFMUG1WclQycHJZdGthRDRlLTExNENtQlNraFEyVnFIWkRMaDhrek1URDdPSE9nOHcwdHFCRFd0aEhRY2tENUYxYXhsZ2VFVTZGT1N4M1hHZ1E?oc=5",
+   "category": "",
+   "date": "2026-12-03T08:00:00.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-12-13T09:12:09.464Z",
+   "story": "dcee35de577d"
   },
   {
    "id": "9919015e40d3",
@@ -2646,6 +2770,20 @@
    "lng": 120.2808,
    "firstSeen": "2026-12-12T11:17:30.673Z",
    "story": "b0af5fe0ae77"
+  },
+  {
+   "id": "4a667f7437eb",
+   "title": "IKEA台南店：全台首間購物中心小型店，五間居家展間，還有台南限定美食~",
+   "source": "熱血玩台南。跳躍新世界",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rcW5NcHVZWlpWX1JxaThHc2F0Q21SSUhYbUMwZUhWdnZQb1BTRVF5LVNHb0lCcFRkaGtLdFNDbUNVd29HZGRkM1N4TFZWUQ?oc=5",
+   "category": "",
+   "date": "2026-12-01T08:00:00.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-12-13T09:12:09.464Z",
+   "story": "4a667f7437eb"
   },
   {
    "id": "57bb0fa1c953",
@@ -16617,7 +16755,7 @@
    "lat": 23.0793,
    "lng": 120.3002,
    "firstSeen": "2026-10-02T00:58:13.142Z",
-   "story": "6bbf8da9fef7"
+   "story": "20f0fa854c67"
   },
   {
    "id": "be2384770f3e",
@@ -16645,7 +16783,7 @@
    "lat": 23.0861,
    "lng": 120.2726,
    "firstSeen": "2026-10-06T01:48:42.791Z",
-   "story": "6bbf8da9fef7"
+   "story": "8b891c231c64"
   },
   {
    "id": "f4dd58eac129",
@@ -16674,146 +16812,6 @@
    "lng": "",
    "firstSeen": "2026-10-13T02:38:56.133Z",
    "story": "624b54b79695"
-  },
-  {
-   "id": "824fdc22fab5",
-   "title": "美光加速在台布局！F11E 7月動工、銅鑼及台南入設備、台中封測10月啟用",
-   "source": "LINE TODAY",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QbktvQ29NdU9pZk9tTGtiMUlzZVJOeDJlblF4VmNaREd1N2lJZjRRY2d3dURGZ3BhTUk0bGg4MWVFNDZXbnhFWUVnbW9JUGN1V3ZYb1lOMS1ZLVc4NUVtbVU4Q18?oc=5",
-   "category": "新建設",
-   "date": "2026-10-01T14:21:18.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-10-02T00:58:13.142Z",
-   "story": "824fdc22fab5"
-  },
-  {
-   "id": "e7d0cabf7b4b",
-   "title": "複製南科、青埔暴漲模式！竹科東擴的第一哩路 「這區」還在5字頭",
-   "source": "地產天下",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8yZGtrSmtkMFROYWhUMU1pWlBOMFhQNUtkUFY4clMxU2N1bk5za3RNa19YQk1LVGxJRG5qQVdNa3ZiUjNLc1dVX084VlRQa00z?oc=5",
-   "category": "",
-   "date": "2026-10-01T12:42:00.000Z",
-   "snippet": "",
-   "district": "新市區",
-   "lat": 23.0827,
-   "lng": 120.2858,
-   "firstSeen": "2026-10-02T00:58:13.142Z",
-   "story": "e7d0cabf7b4b"
-  },
-  {
-   "id": "4a686aa245f6",
-   "title": "排除萬難、重現風華：台南市商業總會會館（原醉仙閣）耐震改建工程正式動工！（天地傳媒，通天透地，貫穿古今）",
-   "source": "g4.village.tw",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51b09iNVFQbVBKOWVhQXlMdTJNSkdtZVpuVEppWHJoXzhPOFBLVmw4RVNQYXVhY2lvTU5BUXRVY29FcUdfSGZYYzl0WXdvRHExY2p1cmwzOFlJT3RQ?oc=5",
-   "category": "新建設",
-   "date": "2026-10-01T12:17:33.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-10-03T23:57:20.961Z",
-   "story": "4a686aa245f6"
-  },
-  {
-   "id": "61502552ec29",
-   "title": "台南市警局向市府擬退休人員進行防詐宣導講座",
-   "source": "蕃新聞",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SS3doSE1EMDVaN2JKeWZtTVgtbXJlbExabVloUU1LQ2IxOWJhRkxiRnZULVZaLVZVM3BQdnVZY3VTVFVjb05XX2E5MXF5LU5jb1E?oc=5",
-   "category": "",
-   "date": "2026-10-01T11:59:00.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-10-02T00:58:13.142Z",
-   "story": "61502552ec29"
-  },
-  {
-   "id": "fef453a58cb1",
-   "title": "台南48年名店\"阿江鱔魚\"不關了! 73歲老闆:姪子接手",
-   "source": "tw.news.yahoo.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNY0NoRXY4bmlYZi0tdHV2Y0g1UkNLSWV5ekxNVjd6amNvQk1CZ3U1ZkdCMkQzNW1IZEZ5VVZKc2c4YzdHMU9sdS1XOG80RnlnaWxhVXRvVVBhOWd2ZXNib255VjBTQjgxb01Pb1h6VGpmOVE2SThPX190U0xBYXNfTXprdmg1UlB6VUtiOUlXZUktN0J5NU9sRVpNSEhOeEh6eXRzZlFHdzh5dW11YmVIazF2SkFCbDJlbDUwcUNNaFBBSG5RTGdNc2VxOXJLMWJQUnNvX3JOTU5SamlybzVzdU14Sm1hU0xEZFZSakE4NnZpWUk2bVg0RFozQURXcUN6bVdLQUY4MW81ZWpHSDUxQ0NUQXQ1THp5YzdZV1pRc1ExeXpFMWhyZGpTYzFGMDg2WkxpdTFCeVotSzhod2hOWlNn?oc=5",
-   "category": "",
-   "date": "2026-10-01T11:40:02.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-10-03T00:35:14.753Z",
-   "story": "fef453a58cb1"
-  },
-  {
-   "id": "8465b9737161",
-   "title": "永康大同市地重劃今動土 台南市長黃偉哲：兼顧公共建設與地主權益",
-   "source": "報新聞",
-   "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNb1hVTE1VRE43U2d4R0N3Y3k3Mk04VVJKU1lEQmF3Vlh1Nk9lZkNwVk1XVTBsYTd0SXlfeEpBUWJYM0pjYVY5cUE4VmU0Ymx4T3UyOFQ5VC1vRHpvY3Q3NzRwTGoyVlJneHZaLVZianRQcjVEOWFKd2dLQ1hyY2Y5Q3oxRjRMR21DMzdxYk5jODRJLTlCckVYemtfTWl6Q0NDZmVzY0J4bGtQVXlNMklMUkN1Ym1KMXBZc3dJd2VOd013UWVXblhhbG44R1FhYTNDTGZFeHV1S0tUbjZUSVRBU2pUYnMxVmtnYTZkRDd4ZjJXMzJTdG9Bd1oxT2xaZjF5VHV6TkN4b3drRFBGMGpmQ2lpLTVIZnFlajZ1UGlGcE5tOVpoTGpXcW9QSzNiSEZ1SERGUVNyV2ZSM1I1R2loN191ZTdRS1RFc1l6cU1tVm1JTnVfQl8tb3hZaG1Od2pMZ3V4eDFjZw?oc=5",
-   "category": "新建設",
-   "date": "2026-10-01T11:26:32.000Z",
-   "snippet": "",
-   "district": "永康區",
-   "lat": 23.0271,
-   "lng": 120.2578,
-   "firstSeen": "2026-10-03T23:57:20.961Z",
-   "story": "8465b9737161"
-  },
-  {
-   "id": "ec317a0bc781",
-   "title": "台南債務管理獲財政部考核甲組第1名 黃偉哲肯定財政紀律與減債成果",
-   "source": "蕃新聞",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yUFJtLVI2bTItd2RNYUNST08wY05kSmU0YVY1T0ZUamFxTzBCUUpUMnZfSnJGTGs1NlBzb1V6ODhOclByVm5qdW01NTJHZHF0cXc?oc=5",
-   "category": "",
-   "date": "2026-10-01T11:25:00.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-10-02T00:58:13.142Z",
-   "story": "ec317a0bc781"
-  },
-  {
-   "id": "e755ad666291",
-   "title": "國科會通過13投資案「總計512億」 南亞科新廠落腳南科屏東園區",
-   "source": "tw.news.yahoo.com",
-   "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQYTFJQWlZR09TMVJuZnAtTUNGU1ctUTRXV2ZYQ18xVUtIZm02VGxxR2lyOWZha1VOYWlKYng2cUN2Y3BqTU81aURyUll2aFpkd3UyMG5VRWlCdFU2eGE3T3RHZThKQU9MVWQ5RjhFMWpKc25lRFZtQUZDMFA3dnJtblJydm95d044RDd2dzdCaWowTzJfQnM4dTJFZEhtM1dvLXNXZ0k5VFhodldPdUtXTk03dVVwcnFDcC1nUzR6d0NxQ3lvdTVaRmNGQ2lidXdkTGRnTWlhckVPQUI4SHJUbndHZlFZWGRYTTNCMnVwUHN4MHprQWg4Qm1UYU92OHNJU3NzcjlDTWIxMFY1TlprRjMwQW5fWk9MX0FpMjFEYWdqTV9tRDlhcGpvalpxTjZvenNqRUFleWVMYW9YZzZPWGMwd2Z1anp4Um5pLU5nVlpQUVAxZDV2bGxreVl5dU0zc2Z4YkJrUUV0MUxaWG5OdTA3RkJVdXowb2haTw?oc=5",
-   "category": "新投資案",
-   "date": "2026-10-01T11:22:02.000Z",
-   "snippet": "",
-   "district": "新市區",
-   "lat": 23.0875,
-   "lng": 120.2744,
-   "firstSeen": "2026-10-02T00:58:13.142Z",
-   "story": "6bbf8da9fef7"
-  },
-  {
-   "id": "95207e1373cd",
-   "title": "南科園區再添3生力軍 2026年投資金額已破千億元",
-   "source": "DIGITIMES",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWmVpc09oQkRWQnJSMmlXOEtKNHI5N1pzcmlzRl9Sa3IyeVlheXhjNjdfY095Sy12OUZxcWpUaXFMRVplRjBVUWt2SlNqdTZUSHhWcGNfZi1OQ2g1cWlJRWFtMGw5czBaZEMydnRoNVJSNjZJQ21jcXQwUTd1WXR0bFVwZWQzejBFVWs4Qjh3?oc=5",
-   "category": "新投資案",
-   "date": "2026-10-01T10:29:00.000Z",
-   "snippet": "",
-   "district": "新市區",
-   "lat": 23.0775,
-   "lng": 120.274,
-   "firstSeen": "2026-10-02T00:58:13.142Z",
-   "story": "95207e1373cd"
-  },
-  {
-   "id": "6bbf8da9fef7",
-   "title": "科學園區審議會通過 13 件投資案，南亞科將進駐南科屏東園區",
-   "source": "TechNews 科技新報",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OVklaZGxXdVhGeHdKUURFdFphZGRHUkRJTUFFcEpxMjNzQ25CVUxSOGtWRzRVQ3U4dDI5UDAwTlBPWUJPT3hHa0J5Q1hJMVhnTnp3X0Uwam1WeEQ4T2d6bGp1TQ?oc=5",
-   "category": "新投資案",
-   "date": "2026-10-01T10:02:41.000Z",
-   "snippet": "",
-   "district": "新市區",
-   "lat": 23.0729,
-   "lng": 120.2862,
-   "firstSeen": "2026-10-02T00:58:13.142Z",
-   "story": "6bbf8da9fef7"
   }
  ]
 }
