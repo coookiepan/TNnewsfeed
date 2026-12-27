@@ -1,15 +1,44 @@
 {
- "lastFetched": "2026-12-26T01:27:16.389Z",
+ "lastFetched": "2026-12-27T00:58:05.611Z",
  "addedLastRun": [
-  "327c2bb43a8a",
-  "663e2c35d5f6",
-  "3f2cbd605b06",
-  "27c8248a116c",
-  "242f3de6c557",
-  "5e0f436f0045",
-  "9a3aa5a2f472"
+  "53fd8ef0a4ec",
+  "08c22def664d",
+  "27fffb1b1511",
+  "e2220606a5c6",
+  "cbab603ca1ad",
+  "7a4d4545dbf9",
+  "b23594f5956a",
+  "35c0bf6fc035"
  ],
  "news": [
+  {
+   "id": "27fffb1b1511",
+   "title": "連陳亭妃都愛！彰化人氣蛋黃酥插旗台南！市長親臨剪綵 滿額抽獎、打卡送布丁",
+   "source": "newsdaily.tw",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xeWN4NW94UVNQczdxTVZQOEVCOGxDUXNrdFUzY01nWDFFam5vNHdLNWd5SXAxcEhQRnVvaXBMWE1SbzBCNlBZMjhlZVFpUQ?oc=5",
+   "category": "",
+   "date": "2026-12-26T06:07:00.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-12-27T00:58:05.611Z",
+   "story": "27fffb1b1511"
+  },
+  {
+   "id": "cbab603ca1ad",
+   "title": "【台南遊記】台南百年的紅磚時光｜在2027 年熄燈之前，再一次走進「知事官邸生活館」這座百年古蹟",
+   "source": "vocus.cc",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pOVl5VEs0YWQ4VllnRDduSzg1MjYzZ3lXR05qYzhTazF5SFY5MzFJVF9mdmd1ZmVSSWl5bmQ0SnFaMTdvMW43Ti1aRFQzdFM1aDljWkVVVkNQR2VHWVHSAWNBVV95cUxPQThuX2xwS0FUMDhWSEgwQThPam9BX20zZkxGWFJ0Q1R4dFlCeXItelV6cDN4UHhqb3NMamRSWm5pMWR4SUZublRQak5IWTcwQk8tdHBmQmdudFFyU1FzNTVZVkE?oc=5",
+   "category": "",
+   "date": "2026-12-25T23:01:13.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-12-27T00:58:05.611Z",
+   "story": "cbab603ca1ad"
+  },
   {
    "id": "242f3de6c557",
    "title": "台南東橋重劃區 房價看漲",
@@ -179,6 +208,20 @@
    "story": "1cc7375e053a"
   },
   {
+   "id": "e2220606a5c6",
+   "title": "台南府城路網再補缺口！忠義路三段400公尺新闢道路正式開放",
+   "source": "PChome Online 新聞",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcjdvWUVFMXh5djUwTFpCSkI1NHJJZTcxZmNENE1yVmdKQk8yclpQdzJyczBfRXpiTlhvaDFmQnRQTWdUSmw0WWg4dGk2Qkd5dVg2QjlRYzJwa01uSDJENTlFUGllNVluQ0xhdjBnMnI2R1FSakpzZDlja3FNSHI0cXhkb25mNHhHcldpag?oc=5",
+   "category": "新落成",
+   "date": "2026-12-24T00:00:00.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-12-27T00:58:05.611Z",
+   "story": "e2220606a5c6"
+  },
+  {
    "id": "47d578c078d0",
    "title": "國科會38次會議核准南科2家投資進駐園區",
    "source": "蕃新聞",
@@ -319,6 +362,34 @@
    "story": "0444ee35f32b"
   },
   {
+   "id": "b23594f5956a",
+   "title": "2026 全台捷運最新進度：台北、新北、桃園、台中、台南、高雄路線圖、通車時間整理",
+   "source": "果仁家",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8yU2kwaHZZQzl2dTVGUVQtamFfN2djLUk5elNGMlgtOU1Yb1ZCQ1NvZXhDeUpjRXpiS1hpek15Mmo1OG5VcmViLU1HV0NuVml2eTBN?oc=5",
+   "category": "",
+   "date": "2026-12-23T08:00:00.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-12-27T00:58:05.611Z",
+   "story": "b23594f5956a"
+  },
+  {
+   "id": "7a4d4545dbf9",
+   "title": "黃偉哲細數8年招商成果 台南吸引投資近4359億元",
+   "source": "蕃新聞",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81NUpmcE92RkNhYlpXTnFtY2NsVWdid3FUWXp0V1ZkQ2c5NGJOMEg0eXA1cEgtZ3AzamZVQk80WU45dGFNUlRmTmNBY2RHM21OZWc?oc=5",
+   "category": "新投資案",
+   "date": "2026-12-23T06:15:20.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-12-27T00:58:05.611Z",
+   "story": "7a4d4545dbf9"
+  },
+  {
    "id": "b65d6a916c1e",
    "title": "台南市政屢獲殊榮 文化、救護、商圈、建設皆獲獎",
    "source": "報新聞 Mega News",
@@ -457,6 +528,20 @@
    "lng": "",
    "firstSeen": "2026-12-25T01:30:18.587Z",
    "story": "7430609c0581"
+  },
+  {
+   "id": "08c22def664d",
+   "title": "台南玉井芒好玩2026｜12/18免費親子活動，大型遊具、泡泡派對與美食市集三天登場",
+   "source": "vocus.cc",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPNmJkb3Z5WmdXTmx6SHF6bTBvVGtiXzBiRDdROWlnRkFUYVlmOWlwXzM2ZXFhenNlb25GNm1yZDh2R0pVMFZ0V3VTU2hMeW9vdmhiMTBxUGdHVUJoQ2fSAWNBVV95cUxPeG5KRWlob1JJRzRic3dtUmhDbWYycFdSS1JYN0NqUUJxUVB6ZzBKNUhlMDNvVjNyTzYtSTM1QnJ2alBwS2hwVUhFdmhRN29VY2V2REdULTF5U2RPUlQzSHNHbGc?oc=5",
+   "category": "",
+   "date": "2026-12-22T11:25:08.000Z",
+   "snippet": "",
+   "district": "玉井區",
+   "lat": 23.1144,
+   "lng": 120.4522,
+   "firstSeen": "2026-12-27T00:58:05.611Z",
+   "story": "08c22def664d"
   },
   {
    "id": "b1b49b317943",
@@ -960,7 +1045,7 @@
    "lat": "",
    "lng": "",
    "firstSeen": "2026-12-19T23:56:32.241Z",
-   "story": "9c4fa771b8ad"
+   "story": "53fd8ef0a4ec"
   },
   {
    "id": "4e239698e9f2",
@@ -1002,7 +1087,7 @@
    "lat": "",
    "lng": "",
    "firstSeen": "2026-12-19T23:56:32.241Z",
-   "story": "9c4fa771b8ad"
+   "story": "53fd8ef0a4ec"
   },
   {
    "id": "29c933992bf1",
@@ -1044,7 +1129,21 @@
    "lat": "",
    "lng": "",
    "firstSeen": "2026-12-19T23:56:32.241Z",
-   "story": "9c4fa771b8ad"
+   "story": "53fd8ef0a4ec"
+  },
+  {
+   "id": "53fd8ef0a4ec",
+   "title": "台南文化中心「Arts Hub藝文聚場」啟用 黃偉哲市長盼讓藝文貼近市民生活",
+   "source": "今傳媒 JNEWS",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zOWIzUVdwWU1Kdzg1bTIyLTV6NktQQnRPdktLbm5sM3h2OWc0WW5DODBxLXh3clgwalFDTmRycFRScmtxNXRpMkh3RnQ2MW5hQUHSAVJBVV95cUxNczliM1FXcFlNSnc4NW0yMi01ejZLUEJ0T3ZLS25ubDN4djlnNFluQzgwcS14d3JYMGpRQ05kcnBUUnJrcTV0aTJId0Z0NjFuYUFB?oc=5",
+   "category": "新開店",
+   "date": "2026-12-19T07:26:30.000Z",
+   "snippet": "",
+   "district": "",
+   "lat": "",
+   "lng": "",
+   "firstSeen": "2026-12-27T00:58:05.611Z",
+   "story": "53fd8ef0a4ec"
   },
   {
    "id": "99444f7b3ef0",
@@ -2291,6 +2390,20 @@
    "lng": 120.3034,
    "firstSeen": "2026-12-14T09:35:08.121Z",
    "story": "1962edfdd39e"
+  },
+  {
+   "id": "35c0bf6fc035",
+   "title": "台南楠西梅嶺洋紅風鈴木盛開 走步道賞花泡溫泉",
+   "source": "LIFE 生活網",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNeG56V0x5Y2JsRk9ZeGFHREdqMy1rTWw5di1NXzVEWUZIS3lGS25ERE1KSVdnM3QyRl9FQWs3WE51bTBNZGZNc2ZBSTl1b09tbVR5VUhjNXZxb2lsbWRONklEWDcyY1lxYlBLU3NCUDFfZmZvaGNGTC1SRUlYYlAzUEZ4X2NIcFNmdk5iU1FlZExaUUNwWVJ6aW81cWtJV2RxUVJpZEZJV1BnSnd5YUFjMWRiRnlTZUt5eFQwQVc3dkRGWUptb0RGN0NWWnlfVThkSlNQRkJUTksxSjlyR3BjSjEwN2pPdGNJY0I5WlpuQ296MlB2UlpadDJ2a3p2TEJ3bzJXbTRsc0tMVFJVcS1aZHYxOEc1Q3phQ1JlY3pSOGRqcVJ4QWdkbTdLNVN5MHNNX2lteUw5amx2RHRGREFyV18zQjM?oc=5",
+   "category": "",
+   "date": "2026-12-14T08:00:00.000Z",
+   "snippet": "",
+   "district": "楠西區",
+   "lat": 23.1716,
+   "lng": 120.4655,
+   "firstSeen": "2026-12-27T00:58:05.611Z",
+   "story": "35c0bf6fc035"
   },
   {
    "id": "aad82e94b402",
@@ -16697,118 +16810,6 @@
    "lng": "",
    "firstSeen": "2026-10-16T23:44:10.726Z",
    "story": "0e5de30fdec8"
-  },
-  {
-   "id": "228f36465639",
-   "title": "2026台南市日本日登場 黃偉哲力促半導體與AI產業合作",
-   "source": "新媒體經紀人",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wNmplOXg4YjFDcFZTbVVPLVdfNk9HblZqMDNiZUJEdGg4bVhLYjQ3SG1lM25DMWFHU25kTWhvcFE2aVhpcWYtM3RXUWlkMUw2T25aVThoSkZlaTcxb2JNbjNB?oc=5",
-   "category": "",
-   "date": "2026-10-16T12:54:46.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-10-16T23:44:10.726Z",
-   "story": "228f36465639"
-  },
-  {
-   "id": "fcb1eb15f86a",
-   "title": "台南鐵路地下化將首階通車 今22:29地面末班車駛離",
-   "source": "你的公共電視",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGVW1vYmI4NzlLWkdGR1o5ZDJFM1lLR2pIVDl1M0V5cDhmUGVYdkVpWVd2TkdCTGJXNlQ0QUlkNUhtdDVJRnVoV2hFZkE4d1E?oc=5",
-   "category": "",
-   "date": "2026-10-16T12:52:38.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-10-16T23:44:10.726Z",
-   "story": "fcb1eb15f86a"
-  },
-  {
-   "id": "6ad3ed9a7092",
-   "title": "臺南日本日深化產業交流 黃偉哲：攜手日商布局AI與智慧製造新商機",
-   "source": "蕃新聞",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qT2F3TWFmOVJ2SElPZEk5c21BVnJyUmlRM3hSLVdzX2hFOTlhWHFsUlVEd2tLZFg2cFhDc1ROZnZsUlg4cl9Cd2FzMWR5Q0NHQUE?oc=5",
-   "category": "",
-   "date": "2026-10-16T12:04:00.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-10-16T23:44:10.726Z",
-   "story": "6ad3ed9a7092"
-  },
-  {
-   "id": "eda0bcd5e99b",
-   "title": "大苑子台南車站「1936店」10/17開幕！推台南柳丁春烏龍、橙光酪梨2款限定飲品",
-   "source": "食力 foodNEXT",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQQ0dVSHFwUDE0dFJFQ0ZPUHhxeFBuWXRONjZLQUNtYzlES21Pc0dEcnpYNW5nYjY0Vks4WFNWeUFGVGVoV19NMGQ4Uk5xeXhubFNKUXJlRUVJNUtIOVpJVC00Vk50X1N4UWJLUVJiRQ?oc=5",
-   "category": "新開店",
-   "date": "2026-10-16T10:03:25.000Z",
-   "snippet": "",
-   "district": "東區",
-   "lat": 22.9885,
-   "lng": 120.2169,
-   "firstSeen": "2026-10-16T23:44:10.726Z",
-   "story": "eda0bcd5e99b"
-  },
-  {
-   "id": "4604b547ca3c",
-   "title": "台南觀光影片進駐首爾8大地鐵站 預計觸及千萬人次",
-   "source": "蕃新聞",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yZHpHX2RhcHhYemNNSmpBVlJKSjBNeW9rcHpqc1k0aUF0Z2xnNEFWUld5OWlIelYwdkc4Q084VC1aREhVbXhzZThSV1hlMkIzUGc?oc=5",
-   "category": "新開店",
-   "date": "2026-10-16T09:16:00.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-10-16T23:44:10.726Z",
-   "story": "4604b547ca3c"
-  },
-  {
-   "id": "6783e69d1187",
-   "title": "台南新站17日通車 超商、藥妝進駐年底拚20品牌",
-   "source": "客新聞 HakkaNews",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9GNDZXS1pRdklDdThMV25ITU85aEJBRVhfc1dVazIweVFyam84aXpESGwwS0JCUWpWME1pWVNyLXlyOFBmblhCbDh4Vkx4OFZt?oc=5",
-   "category": "新開店",
-   "date": "2026-10-16T09:05:00.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-10-16T23:44:10.726Z",
-   "story": "6783e69d1187"
-  },
-  {
-   "id": "4d7402edf90b",
-   "title": "台南安平雅樂軒高空酒吧新開幕 「味噌調酒」配蜂蜜滷味",
-   "source": "玩咖Playing",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03NWJncFhYVVhDaXJHSUZxTGlGbjN1ellHRkFTbVBHR014Wm0zRlcyamEwcnVXOUtGa3U5VmxwOWZBdWwwSUZTZWlWNzk4UUFWTW5ycElzdw?oc=5",
-   "category": "新開店",
-   "date": "2026-10-16T09:03:00.000Z",
-   "snippet": "",
-   "district": "安平區",
-   "lat": 22.995,
-   "lng": 120.1555,
-   "firstSeen": "2026-10-16T23:44:10.726Z",
-   "story": "4d7402edf90b"
-  },
-  {
-   "id": "97db91e4b033",
-   "title": "台南地下化新站10／17通車！商店同步試營運 停車、寄物服務一次看",
-   "source": "ETtoday新聞雲",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55ZTk1M1Q0d1Qxa2dXSG80UnFxcnAtLUswcWp2dEs1VVRuX04wZEpwWmVVcFpuRzlRcHR3MnhvM2s3dlUxM3pDamdFRUF4OFM0TjJnd1otYjdfMkxHNUHSAUtBVV95cUxQRTJ1Z2ZhYjZqOC1SclAzYm1IM084TWp2VUZ3dDZYQ3pXcDlPZnNxSDhuVWtWbFNWbW5YSExGUmJqMXpsaktqOXZRTzQ?oc=5",
-   "category": "新開店",
-   "date": "2026-10-16T07:57:00.000Z",
-   "snippet": "",
-   "district": "",
-   "lat": "",
-   "lng": "",
-   "firstSeen": "2026-10-16T23:44:10.726Z",
-   "story": "97db91e4b033"
   }
  ]
 }
